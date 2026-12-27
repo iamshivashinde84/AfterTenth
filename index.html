@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After Tenth</title>
+<meta name="claude:search" content="After Tenth is a worldwide career guide for students finishing Class 10 or about age 16. Pick a country on a spinning globe to see its school streams drawn as a route map, open careers, take an interest match, search by dream job, compare two streams and save a plan. Yellow and blue road-sign look.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#paths">Skip to paths</a>
+<header class="top">
+  <a class="logo" href="#start"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M15 3h3v26h-3z"/><path d="M4 6h19l5 4-5 4H4z"/><path d="M28 16H12l-4 3.500 4 3.500h16z"/></svg>After Tenth</a>
+  <nav aria-label="Main"><a href="#paths">Paths</a><a href="#match">Match me</a><a href="#jobs">Dream job</a><a href="#compare">Compare</a><a href="#plan">My plan <b id="planCount">0</b></a></nav>
+  <div class="track" aria-hidden="true"><i id="train"></i></div>
+</header>
+
+<main>
+<section class="hero band" id="start">
+  <div class="intro">
+    <h1>Finished Class 10? Find your next path.</h1>
+    <p>Choose your country and see the streams you can take next, then the careers each one leads to.</p>
+    <div class="search">
+      <label for="country">Your country</label>
+      <div class="box"><input id="country" type="text" placeholder="Type a country" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="countryList" aria-autocomplete="list">
+      <ul id="countryList" role="listbox" aria-label="Countries" hidden></ul></div>
+    </div>
+    <div class="chips" id="popular" aria-label="Popular countries"></div>
+    <p class="small">You can also drag the globe and select a country on it.</p>
+  </div>
+  <div class="world">
+    <canvas id="globe" aria-hidden="true"></canvas>
+    <div class="post" id="post" aria-live="polite"></div>
+    <div class="tip" id="globeTip" hidden></div>
+  </div>
+</section>
+
+<section class="band" id="paths">
+  <div class="wrap">
+    <div class="head"><h2 id="pathsTitle"></h2><p id="pathsLead"></p></div>
+    <p class="notice" id="pattern" hidden></p>
+    <div class="route" id="route">
+      <div class="from" id="from"></div>
+      <svg id="lines" aria-hidden="true"></svg>
+      <div class="streams" id="streams" role="group" aria-label="Streams"></div>
+      <article class="panel" id="panel" aria-live="polite"></article>
+    </div>
+    <dl class="facts" id="facts"></dl>
+  </div>
+</section>
+
+<section class="band blue" id="match">
+  <div class="wrap two">
+    <div>
+      <h2>Match your interests</h2>
+      <p>Answer twelve quick questions. The paths in <span class="where"></span> move as you answer.</p>
+      <div class="quiz" id="quiz"></div>
+    </div>
+    <div>
+      <h3 id="raceTitle">Your best matches so far</h3>
+      <div class="race" id="race"></div>
+      <p class="small">This compares interests only. Weigh it with your marks, costs and what is offered near you.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="jobs">
+  <div class="wrap">
+    <div class="head"><h2>Start from a dream job</h2><p>Pick a career to see which paths in <span class="where"></span> lead there.</p></div>
+    <div class="tools"><label for="jobSearch">Search careers</label><input id="jobSearch" type="search" placeholder="Try pilot, health or maths"><div class="chips" id="jobFilter"></div></div>
+    <div class="jobs" id="jobGrid"></div>
+  </div>
+</section>
+
+<section class="band yellow" id="compare">
+  <div class="wrap">
+    <div class="head"><h2>Compare two paths</h2><p>Put any two paths in <span class="where"></span> side by side.</p></div>
+    <div class="picks"><div><label for="cmpA">First path</label><select id="cmpA"></select></div><div><label for="cmpB">Second path</label><select id="cmpB"></select></div></div>
+    <div id="cmpOut"></div>
+    <p class="small">The bars are our own rough guide to each type of path, not official data.</p>
+  </div>
+</section>
+
+<section class="band" id="plan">
+  <div class="wrap two">
+    <div>
+      <h2>My plan</h2>
+      <p>Paths and careers you save are kept in this browser only.</p>
+      <div id="saved"></div>
+    </div>
+    <div>
+      <h3>Before you decide</h3>
+      <ul class="checks" id="checks"></ul>
+      <div class="row"><button class="btn" id="copyPlan">Copy my plan</button><span id="copyMsg" role="status"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="questions">
+  <div class="wrap two">
+    <h2>Questions students and parents ask</h2>
+    <div class="faq">
+      <details open><summary>What if I choose the wrong stream?</summary><p>It happens often and can usually be fixed. Changing is easiest in the first few weeks. Later you may need to repeat some work, take a bridging course or sit extra exams. Ask your school for its last date to switch.</p></details>
+      <details><summary>Is a vocational path only for students with low marks?</summary><p>No. In several countries a large share of students choose it, and many technical careers are in demand. Check two things first: is the certificate recognised, and does it allow higher study later?</p></details>
+      <details><summary>Should I follow my friends or my parents' choice?</summary><p>Listen to both, then test the idea yourself. Read a Grade 11 textbook from the stream, talk to two people doing the job, and see whether you still want it.</p></details>
+      <details><summary>My family cannot afford a long degree. What can I do?</summary><p>Look at paid apprenticeships, public colleges, scholarships and technical diplomas that lead into a degree later. Ask about total cost, including travel, books and exam fees.</p></details>
+      <details><summary>Will this career still exist when I qualify?</summary><p>Tasks will change in nearly every job. Strong maths, clear writing, digital skills and working well with people stay useful wherever you go.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap two">
+    <div><a class="logo" href="#start">After Tenth</a><p>A free guide to what comes after Class 10, for students everywhere.</p></div>
+    <p class="small">School systems change. This guide was written in December 2026 from general knowledge of each system, with spot checks on recent reforms. Confirm subjects, dates and entry rules with your school or ministry. Map outlines are simplified from Natural Earth and are not a statement on any border.</p>
+  </div>
+</footer>
+
+<dialog id="career" aria-labelledby="careerName"></dialog>
+
+<script src="vendor/d3-array.min.js"></script>
+<script src="vendor/d3-geo.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="data/world.js"></script>
+<script src="data/fields.js"></script>
+<script src="data/careers.js"></script>
+<script src="data/systems.js"></script>
+<script src="js/globe.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
