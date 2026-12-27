@@ -291,6 +291,7 @@ $('copyPlan').addEventListener('click', async () => {
 function paintAll() {
   document.querySelectorAll('[data-t]').forEach(e => { e.textContent = t(e.dataset.t, {c: nameIn(here)}); });
   document.querySelectorAll('[data-p]').forEach(e => { e.placeholder = t(e.dataset.p); });
+  $('qr').alt = t('suAlt');
   $('toTop').ariaLabel = $('toTop').title = t('toTop');
   $('langNow').textContent = LANGS.find(l => l[0] === lang)[1];
   paintChecks(); paintPopular(); paintPaths(); paintQuiz(); paintRace(); paintJobs(); paintCivil(); fillCompare(); paintPlan();

@@ -161,3 +161,8 @@ dialog[open]{animation:arrive .4s cubic-bezier(.2,1.2,.4,1)}@keyframes arrive{fr
 .to-top{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:9;width:52px;height:52px;padding:0;display:grid;place-items:center;border:3px solid #fff;border-radius:50%;background:#14161f;color:#fff;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .2s,transform .2s,visibility .2s}
 .to-top.on{opacity:1;visibility:visible;transform:none}.to-top:hover{background:#d13028}.to-top svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 @media print{.to-top{display:none}}
+/* support */
+.give{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:32px clamp(32px,6vw,88px);align-items:center;justify-content:space-between}
+.give p{margin-top:14px;max-width:60ch}.give ul{margin:14px 0 0;padding-inline-start:22px}.give li{margin-top:6px}.give a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.give img{display:block;width:100%;height:auto;border-radius:12px;border:3px solid #14161c;background:#fff}
+@media(max-width:820px){.give{grid-template-columns:minmax(0,1fr)}.give img{max-width:300px}}

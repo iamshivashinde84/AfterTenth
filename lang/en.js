@@ -157,6 +157,14 @@ cvRp|Governments below the national level in {c} also hire their own officers. C
 cvRl|State, province or region
 cvRg|This follows the usual pattern in {c}. Details can differ here, so check the official notice.
 cvRn|We do not have separate regional entries for {c}. Local offices and councils may still hire on their own, so check your local government's website.
+suH|Support this website
+suP|This website is free for every student, and you never need to pay to use it. If it helped you and you would like to encourage the work, you can send any amount by UPI. If you are under 18, please ask a parent first.
+suScan|Scan the code with Google Pay or any other UPI app.
+suPhone|On this phone? Save the code, then choose it from your gallery inside your UPI app.
+suName|Before you pay, check that the app shows this name:
+suSave|Save the QR code
+suAlt|Google Pay QR code for sending support by UPI
+foot3|Support this website
 `, quiz: `
 Solving a hard maths puzzle until it finally works
 Finding out how the human body or animals work

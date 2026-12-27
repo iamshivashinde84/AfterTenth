@@ -156,6 +156,14 @@ cvRp|Pemerintah di bawah tingkat nasional di {c} juga merekrut pegawainya sendir
 cvRl|Negara bagian, provinsi, atau daerah
 cvRg|Ini pola yang umum di {c}. Rinciannya bisa berbeda di sini, jadi cek pengumuman resmi.
 cvRn|Kami tidak punya data daerah terpisah untuk {c}. Kantor setempat mungkin tetap merekrut sendiri, jadi cek situs pemerintah daerahmu.
+suH|Dukung situs ini
+suP|Situs ini gratis untuk semua siswa dan kamu tidak pernah perlu membayar untuk memakainya. Jika situs ini membantumu dan kamu ingin menyemangati pekerjaan ini, kamu bisa mengirim jumlah berapa pun lewat UPI, sistem pembayaran India. Jika usiamu di bawah 18 tahun, tanyakan dulu kepada orang tua.
+suScan|Pindai kode dengan Google Pay atau aplikasi UPI lain.
+suPhone|Sedang memakai ponsel ini? Simpan kodenya, lalu pilih dari galeri di aplikasi UPI-mu.
+suName|Sebelum membayar, pastikan aplikasi menampilkan nama ini:
+suSave|Simpan kode QR
+suAlt|Kode QR Google Pay untuk mengirim dukungan lewat UPI
+foot3|Dukung situs ini
 `, quiz: `
 Memecahkan soal matematika sulit sampai ketemu
 Mencari tahu cara kerja tubuh manusia atau hewan

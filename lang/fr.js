@@ -156,6 +156,14 @@ cvRp|Pays choisi : {c}. Les administrations situées sous le niveau national y r
 cvRl|État, province ou région
 cvRg|Voici le modèle habituel pour ce pays ({c}). Des détails peuvent changer ici : consulte l'avis officiel.
 cvRn|Nous n'avons pas de fiches régionales pour ce pays ({c}). Les administrations locales peuvent aussi recruter : consulte leur site.
+suH|Soutenir ce site
+suP|Ce site est gratuit pour tous les élèves et tu n'as jamais à payer pour l'utiliser. S'il t'a aidé et que tu veux encourager ce travail, tu peux envoyer le montant de ton choix par UPI, un système de paiement indien. Si tu as moins de 18 ans, demande d'abord à un parent.
+suScan|Scanne le code avec Google Pay ou une autre application UPI.
+suPhone|Tu es sur ce téléphone ? Enregistre le code, puis choisis-le dans ta galerie depuis ton application UPI.
+suName|Avant de payer, vérifie que l'application affiche ce nom :
+suSave|Enregistrer le code QR
+suAlt|Code QR Google Pay pour envoyer un soutien par UPI
+foot3|Soutenir ce site
 `, quiz: `
 Chercher un problème de maths difficile jusqu'à trouver
 Découvrir comment fonctionnent le corps humain ou les animaux
