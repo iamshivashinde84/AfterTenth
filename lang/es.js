@@ -158,11 +158,11 @@ cvRg|Este es el modelo habitual en {c}. Aquí puede haber diferencias, así que 
 cvRn|No tenemos fichas regionales de {c}. Aun así, las oficinas y los ayuntamientos pueden contratar por su cuenta: consulta la web de tu gobierno local.
 suH|Apoya este sitio
 suP|Este sitio es gratuito para todos los estudiantes y nunca tienes que pagar para usarlo. Si te ayudó y quieres animar este trabajo, puedes enviar cualquier cantidad por UPI, un sistema de pago de la India. Si tienes menos de 18 años, pregunta antes a tus padres.
-suScan|Escanea el código con Google Pay u otra aplicación UPI.
+suScan|Escanea el código con PhonePe u otra aplicación UPI.
 suPhone|¿Estás en este teléfono? Guarda el código y elígelo desde la galería en tu aplicación UPI.
 suName|Antes de pagar, comprueba que la aplicación muestra este nombre:
 suSave|Guardar el código QR
-suAlt|Código QR de Google Pay para enviar apoyo por UPI
+suAlt|Código QR de PhonePe para enviar apoyo por UPI
 foot3|Apoya este sitio
 `, quiz: `
 Resolver un problema difícil de matemáticas hasta que sale
